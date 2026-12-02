@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="日本旅遊日語互動學習：機場、交通、餐廳、購物與住宿實用會話。">
+<title>日本旅遊日語小教室</title>
+<style>
+:root{--ink:#25333a;--muted:#68777d;--paper:#f7f8f6;--white:#fff;--line:#e5eae7;--green:#547b6b;--green2:#eaf1ed;--sand:#f3eee5;--accent:#bd8067;--shadow:0 12px 34px rgba(39,58,49,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.65}
+header{background:linear-gradient(120deg,#eef3ef,#f5f0e8);border-bottom:1px solid var(--line)}
+.wrap{width:min(1080px,calc(100% - 36px));margin:auto}
+nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--green)}
+.navtag{font-size:13px;color:var(--muted)}
+.hero{padding:54px 0 58px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.16em;color:var(--green);font-weight:800}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.2;margin:12px 0 16px;letter-spacing:.02em}
+.hero p{color:var(--muted);max-width:590px;margin:0 0 24px}
+.hero-art{background:rgba(255,255,255,.62);border:1px solid #e1e7e1;border-radius:26px;min-height:220px;display:grid;place-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.sun{width:120px;height:120px;border-radius:50%;background:#d9a58e;position:absolute;top:35px;right:42px;opacity:.82}
+.mountain{position:absolute;bottom:0;width:100%;height:115px;background:#9eb5a8;clip-path:polygon(0 100%,22% 38%,38% 72%,62% 10%,100% 100%)}
+.mountain:after{content:"";position:absolute;inset:0;background:#dce5df;clip-path:polygon(52% 34%,62% 10%,72% 39%,64% 32%,61% 44%,57% 32%)}
+.hero-label{position:absolute;z-index:2;bottom:15px;left:18px;color:#fff;font-weight:700;text-shadow:0 1px 4px #52665c}
+.btn{border:0;border-radius:999px;background:var(--green);color:white;padding:12px 20px;font-weight:700;cursor:pointer;font-size:14px}
+.btn.secondary{background:var(--white);color:var(--green);border:1px solid #d6e0d9}
+main{padding:34px 0 70px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}
+h2{font-size:24px;margin:0}.sub{color:var(--muted);font-size:14px;margin:4px 0 0}
+.tabs{display:flex;gap:8px;overflow:auto;padding:4px 0 15px}
+.tab{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;color:var(--muted);cursor:pointer;font-weight:650}
+.tab.active{background:var(--green);border-color:var(--green);color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 5px;font-size:19px}.muted{color:var(--muted);font-size:13px}
+.phrase{padding:15px 0;border-bottom:1px solid var(--line)}.phrase:last-child{border:0;padding-bottom:0}
+.jp{font-size:21px;font-weight:750;letter-spacing:.02em}.kana{color:var(--green);font-size:13px}.meaning{font-size:14px;margin-top:3px}
+.smallbtn{border:1px solid var(--line);background:#fff;color:var(--green);border-radius:999px;padding:6px 11px;font-size:12px;cursor:pointer;margin-top:9px}
+.dialogue{background:var(--green2);border-radius:14px;padding:15px;margin-top:14px}
+.line{margin:8px 0;font-size:14px}.speaker{font-weight:800;color:var(--green);margin-right:7px}
+.quiz-options{display:grid;gap:9px;margin-top:15px}
+.option{padding:12px 14px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;color:var(--ink)}
+.option:hover{border-color:var(--green)}.option.correct{border-color:#4f8a65;background:#edf6ef}.option.wrong{border-color:#c77d6a;background:#fbefec}
+.feedback{font-size:14px;font-weight:650;margin-top:12px;min-height:24px}
+.quiztop{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
+.flash{background:var(--sand);border-radius:16px;padding:20px;text-align:center;margin-top:12px}
+.flash .jp{font-size:27px;margin:12px 0}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px;text-align:center}
+.hidden{display:none}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:38px 0}.hero-art{min-height:175px}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.navtag{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav><div class="brand">旅する日本語 <span>｜TABISURU</span></div><div class="navtag">TRAVEL JAPANESE · 日文旅遊會話</div></nav>
+  <section class="hero">
+   <div><div class="eyebrow">YOUR JAPAN TRAVEL COMPANION</div><h1>用日語，開啟<br>一段日本旅行。</h1>
+    <p>從機場到街角小店，學會旅行中最實用的日語表達。每句都有假名、中文翻譯與情境對話，還能透過小測驗練習。</p>
+    <button class="btn" onclick="document.querySelector('#lessons').scrollIntoView({behavior:'smooth'})">開始今天的學習 ↓</button>
+   </div>
+   <div class="hero-art" aria-label="富士山與太陽的插畫"><div class="sun"></div><div class="mountain"></div><div class="hero-label">日本旅行，從一句日語開始。</div></div>
+  </section>
+ </div>
+</header>
+<main class="wrap" id="lessons">
+ <div class="section-head"><div><div class="eyebrow">LESSON</div><h2>選擇旅遊情境</h2><p class="sub">點選單元，學習該場景常用的日語。</p></div><span class="muted">共 5 個單元</span></div>
+ <div class="tabs" id="tabs">
+  <button class="tab active" data-scene="airport">✈️ 機場</button><button class="tab" data-scene="transport">🚉 交通</button><button class="tab" data-scene="restaurant">🍱 餐廳</button><button class="tab" data-scene="shopping">🛍️ 購物</button><button class="tab" data-scene="hotel">🏨 住宿</button>
+ </div>
+ <div class="grid">
+  <section class="card"><h3 id="sceneTitle">機場篇 Airport</h3><p class="muted" id="sceneDesc">報到、行李與入境時可以使用的句子。</p><div id="phrases"></div></section>
+  <section class="card"><h3>情境對話 Practice</h3><p class="muted">看看在真實旅行中可以怎麼說。</p><div class="dialogue" id="dialogue"></div></section>
+ </div>
+ <div class="grid" style="margin-top:18px">
+  <section class="card"><div class="section-head"><div><h3>單字小卡 Vocabulary</h3><p class="sub">按下按鈕查看中文意思。</p></div></div><div class="flash"><div class="muted">今日單字</div><div class="jp" id="flashWord">空港（くうこう）</div><div id="flashMeaning" class="hidden">機場</div><button class="btn secondary" id="flip">顯示中文意思</button><button class="smallbtn" id="nextWord">換一個單字 ↻</button></div></section>
+  <section class="card"><div class="quiztop"><span>QUICK QUIZ · 小測驗</span><span id="score">答對 0 題</span></div><h3 style="margin-top:12px">這句日文是什麼意思？</h3><div class="jp" id="question">すみません。</div><div class="quiz-options" id="options"></div><div class="feedback" id="feedback" aria-live="polite"></div><button class="btn secondary" id="nextQuestion">下一題 →</button></section>
+ </div>
+</main>
+<footer><div class="wrap">旅する日本語 · 日本旅遊日語小教室<br>本教材為日語學習用途，實際用語可依情境調整。</div></footer>
+<script>
+const scenes={
+airport:{title:"機場篇 Airport",desc:"報到、行李與入境時可以使用的句子。",phrases:[
+["チェックインをお願いします。","チェックインを おねがいします","我想辦理報到。","Chekkuin o onegaishimasu"],
+["荷物を預けたいです。","にもつを あずけたいです","我想托運行李。","Nimotsu o azuketai desu"],
+["搭乗口はどこですか。","とうじょうぐちは どこですか","登機門在哪裡？","Toujouguchi wa doko desu ka"]],
+dialogue:[["旅客","すみません、チェックインをお願いします。"],["地勤","はい。パスポートをお願いします。"],["旅客","はい、どうぞ。"]],
+words:[["空港（くうこう）","機場"],["飛行機（ひこうき）","飛機"],["荷物（にもつ）","行李"],["搭乗口（とうじょうぐち）","登機門"]],
+quiz:[["パスポートを見せてください。","請出示護照。",["請出示護照。","我要買車票。","請給我菜單。"],0],["荷物を預けたいです。","我想托運行李。",["我想退房。","我想托運行李。","洗手間在哪裡？"],1]]},
+transport:{title:"交通篇 Transportation",desc:"搭電車、問路與購買車票時的實用句子。",phrases:[
+["東京駅までいくらですか。","とうきょうえきまで いくらですか","到東京車站多少錢？","Toukyou eki made ikura desu ka"],
+["この電車は新宿に行きますか。","この でんしゃは しんじゅくに いきますか","這班電車會到新宿嗎？","Kono densha wa Shinjuku ni ikimasu ka"],
+["駅はどこですか。","えきは どこですか","車站在哪裡？","Eki wa doko desu ka"]],
+dialogue:[["旅客","すみません、駅はどこですか。"],["路人","あそこです。まっすぐ行ってください。"],["旅客","ありがとうございます。"]],
+words:[["駅（えき）","車站"],["電車（でんしゃ）","電車"],["切符（きっぷ）","車票"],["乗り換え（のりかえ）","轉車"]],
+quiz:[["駅はどこですか。","車站在哪裡？",["車站在哪裡？","多少錢？","請給我水。"],0],["この電車は新宿に行きますか。","這班電車會到新宿嗎？",["這班電車會到新宿嗎？","我要搭計程車。","出口在哪裡？"],0]]},
+restaurant:{title:"餐廳篇 Restaurant",desc:"點餐、詢問菜單與結帳時的實用句子。",phrases:[
+["メニューをお願いします。","メニューを おねがいします","請給我菜單。","Menyuu o onegaishimasu"],
+["これを一つください。","これを ひとつ ください","請給我一份這個。","Kore o hitotsu kudasai"],
+["お会計をお願いします。","おかいけいを おねがいします","麻煩結帳。","Okaikei o onegaishimasu"]],
+dialogue:[["店員","いらっしゃいませ。ご注文は？"],["客人","これを一つください。"],["店員","かしこまりました。"]],
+words:[["メニュー","菜單"],["水（みず）","水"],["注文（ちゅうもん）","點餐、訂購"],["会計（かいけい）","結帳"]],
+quiz:[["お会計をお願いします。","麻煩結帳。",["請給我菜單。","麻煩結帳。","請給我一份這個。"],1],["これを一つください。","請給我一份這個。",["請給我一份這個。","我不吃肉。","可以刷卡嗎？"],0]]},
+shopping:{title:"購物篇 Shopping",desc:"詢問價格、尺寸與付款方式時的實用句子。",phrases:[
+["これはいくらですか。","これは いくらですか","這個多少錢？","Kore wa ikura desu ka"],
+["試着してもいいですか。","しちゃくしても いいですか","可以試穿嗎？","Shichaku shite mo ii desu ka"],
+["カードは使えますか。","カードは つかえますか","可以刷卡嗎？","Kaado wa tsukaemasu ka"]],
+dialogue:[["客人","すみません、これはいくらですか。"],["店員","三千円です。"],["客人","カードは使えますか。"]],
+words:[["値段（ねだん）","價格"],["試着（しちゃく）","試穿"],["現金（げんきん）","現金"],["免税（めんぜい）","免稅"]],
+quiz:[["これはいくらですか。","這個多少錢？",["這個多少錢？","可以試穿嗎？","請幫我叫車。"],0],["カードは使えますか。","可以刷卡嗎？",["可以退貨嗎？","可以刷卡嗎？","有其他尺寸嗎？"],1]]},
+hotel:{title:"住宿篇 Hotel",desc:"辦理入住、退房與詢問住宿設施時的實用句子。",phrases:[
+["予約しています。","よやくしています","我有預約。","Yoyaku shite imasu"],
+["チェックインをお願いします。","チェックインを おねがいします","我要辦理入住。","Chekkuin o onegaishimasu"],
+["チェックアウトは何時ですか。","チェックアウトは なんじですか","幾點退房？","Chekkuauto wa nanji desu ka"]],
+dialogue:[["旅客","こんにちは。予約しています。"],["櫃台","お名前をお願いします。"],["旅客","林です。"]],
+words:[["ホテル","飯店"],["予約（よやく）","預約"],["部屋（へや）","房間"],["鍵（かぎ）","鑰匙"]],
+quiz:[["予約しています。","我有預約。",["我有預約。","我要退房。","請給我菜單。"],0],["チェックアウトは何時ですか。","幾點退房？",["入住時間是幾點？","幾點退房？","早餐在哪裡？"],1]]}
+};
+let current="airport",wordIndex=0,score=0,questionIndex=0,answered=false;
+const $=id=>document.getElementById(id);
+function renderScene(key){current=key;const s=scenes[key];$("sceneTitle").textContent=s.title;$("sceneDesc").textContent=s.desc;
+$("phrases").innerHTML=s.phrases.map(p=>`<div class="phrase"><div class="jp">${p[0]}</div><div class="kana">${p[1]}</div><div class="meaning">${p[2]}</div><div class="muted">${p[3]}</div><button class="smallbtn" onclick="speak(${JSON.stringify(p[0])})">🔊 聽發音（裝置支援時）</button></div>`).join("");
+$("dialogue").innerHTML=s.dialogue.map(d=>`<div class="line"><span class="speaker">${d[0]}</span>${d[1]}</div>`).join("");
+wordIndex=0;showWord();questionIndex=0;renderQuiz();
+document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.scene===key))}
+function speak(t){if("speechSynthesis"in window){const u=new SpeechSynthesisUtterance(t);u.lang="ja-JP";speechSynthesis.speak(u)}else{alert("此瀏覽器目前不支援語音播放。")}}
+function showWord(){const w=scenes[current].words[wordIndex%scenes[current].words.length];$("flashWord").textContent=w[0];$("flashMeaning").textContent=w[1];$("flashMeaning").classList.add("hidden");$("flip").textContent="顯示中文意思"}
+$("flip").onclick=()=>{$("flashMeaning").classList.toggle("hidden");$("flip").textContent=$("flashMeaning").classList.contains("hidden")?"顯示中文意思":"隱藏中文意思"};
+$("nextWord").onclick=()=>{wordIndex++;showWord()};
+function renderQuiz(){answered=false;const q=scenes[current].quiz[questionIndex%scenes[current].quiz.length];$("question").textContent=q[0];$("feedback").textContent="";$("options").innerHTML=q[2].map((v,i)=>`<button class="option" data-i="${i}">${v}</button>`).join("");document.querySelectorAll(".option").forEach(b=>b.onclick=()=>checkAnswer(Number(b.dataset.i)))}
+function checkAnswer(i){if(answered)return;answered=true;const q=scenes[current].quiz[questionIndex%scenes[current].quiz.length];document.querySelectorAll(".option").forEach((b,j)=>{if(j===q[3])b.classList.add("correct");else if(j===i)b.classList.add("wrong")});if(i===q[3]){score++;$("feedback").textContent="答對了！"+q[1]+" ✓"}else{$("feedback").textContent="再接再厲！正確答案是："+q[1]}$("score").textContent="答對 "+score+" 題"}
+$("nextQuestion").onclick=()=>{questionIndex++;renderQuiz()};
+$("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)renderScene(b.dataset.scene)});
+renderScene("airport");
+</script>
+</body></html>
